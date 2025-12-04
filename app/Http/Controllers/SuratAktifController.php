@@ -28,6 +28,7 @@ class SuratAktifController extends Controller
             'nim' => $request->nim,
             'prodi' => $request->prodi,
             'keperluan' => $request->keperluan,
+            'status' => 'Menunggu',
         ]);
 
         return redirect()->route('riwayat-pengajuan')->with('success', 'Pengajuan surat berhasil dikirim!');
